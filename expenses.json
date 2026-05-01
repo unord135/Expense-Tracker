@@ -1,0 +1,23 @@
+[
+  {
+    "id": 2,
+    "date": "2026-05-01",
+    "description": "lunch",
+    "amount": 120.0,
+    "category": "food"
+  },
+  {
+    "id": 3,
+    "date": "2026-05-01",
+    "description": "uber",
+    "amount": 80.0,
+    "category": "transport"
+  },
+  {
+    "id": 4,
+    "date": "2026-05-01",
+    "description": "coffee",
+    "amount": 60.0,
+    "category": "food"
+  }
+]
